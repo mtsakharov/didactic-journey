@@ -1,0 +1,1 @@
+- feature-dark-mode-for-admin-panel | [Feature] Dark mode for admin panel
