@@ -1,0 +1,1 @@
+- bug-search-returns-no-results-when-query-has-uni | [Bug] Search returns no results when query has unicode
