@@ -1,0 +1,1 @@
+- DEVE-105 | [Refactor] Replace string-based enums with typed constants
