@@ -1,0 +1,1 @@
+- question-how-long-are-deleted-tickets-retained | [Question] How long are deleted tickets retained?
