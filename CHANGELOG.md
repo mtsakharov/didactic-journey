@@ -1,0 +1,1 @@
+- DEVE-103 | [Feature] Bulk-archive selected tickets
